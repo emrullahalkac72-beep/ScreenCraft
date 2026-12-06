@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/images/icon.png" alt="ScreenCraft" width="112" />
 
-  <h1>ScreenCraft</h1>
+  <h1 style="font-weight: 800; color: #333333; font-family: sans-serif;"><span style="color: #FF8C00;">Screen</span>Craft</h1>
   <p><strong>Modern ekran kaydedici, video/ses editörü, çok katmanlı timeline, PDF anlatım ve yapay zekâ stüdyosu.</strong></p>
   <p>
     <a href="https://github.com/emrullahalkac72-beep/ScreenCraft/actions/workflows/ci.yml"><img src="https://github.com/emrullahalkac72-beep/ScreenCraft/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
