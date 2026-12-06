@@ -31,6 +31,9 @@ jobs:
         with:
           workspaces: "."
 
+      - name: FFmpeg kur
+        run: choco install ffmpeg -y --no-progress
+
       - name: Derle
         run: cargo build --locked --all-targets
 

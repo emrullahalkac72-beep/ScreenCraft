@@ -2116,7 +2116,9 @@ mod audio_sync_tests {
         let mut t = ClockedAudio::new(Vec::new(), 48000);
         t.push(&[1, 2, 3], 0.0, false).unwrap();
         t.discard(&[4, 5]);
-        t.push(&[6, 7, 8, 9, 10], 0.0, false).unwrap();
+        // `elapsed`, parçanın son örneğinin kayıt saatidir; tek karelik parça
+        // 1/48000 sn sürer. 0.0 verilirse ilk parça kayıt öncesi sayılıp atılır.
+        t.push(&[6, 7, 8, 9, 10], 1.0 / 48000.0, false).unwrap();
         // Duraklatma öncesi/ sırasında kalan parçalı örnekler atılmalı.
         assert_eq!(t.sink, vec![6, 7, 8, 9]);
     }
@@ -2138,7 +2140,10 @@ mod audio_sync_tests {
     #[test]
     fn mix_does_not_halve_single_source() {
         assert_eq!(mix_samples(1000, 0), 1000);
-        assert!(mix_samples(30000, 30000) <= 32767);
-        assert!(mix_samples(-30000, -30000) >= -32768);
+        // İki tam ölçekli kaynak taşmadan, tepe sınıra yakın kalmalı.
+        let peak = mix_samples(30000, 30000);
+        assert!(peak > 32000, "tepe {peak}");
+        let neg = mix_samples(-30000, -30000);
+        assert!(neg < -32000, "tepe {neg}");
     }
 }

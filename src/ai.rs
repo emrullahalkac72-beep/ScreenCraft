@@ -1109,7 +1109,13 @@ enum Esc {
 
 fn json_escape(s: &str) -> String {
     let q = serde_json::to_string(s).unwrap_or_default();
-    q.trim_start_matches('"').trim_end_matches('"').to_string()
+    // Yalnızca serde_json'un eklediği sarmalayıcı tırnakları kaldır. `trim_matches`
+    // kullanmak, metin tırnakla bitiyorsa kaçış tırnağını da silip JSON'u bozuyordu.
+    if q.len() >= 2 && q.starts_with('"') && q.ends_with('"') {
+        q[1..q.len() - 1].to_string()
+    } else {
+        q
+    }
 }
 
 pub fn url_encode(s: &str) -> String {
