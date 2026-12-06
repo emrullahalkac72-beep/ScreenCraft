@@ -11,7 +11,7 @@ name = "ScreenCraft"
 path = "src/main.rs"
 
 [dependencies]
-eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts", "accesskit", "x11", "wayland"] }
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts", "accesskit", "x11", "wayland"] }
 egui = "0.31.1"
 rfd = { version = "0.15.4", default-features = false }
 xcap = "0.4.1"
