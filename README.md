@@ -1,5 +1,6 @@
 <div align="center">
   <img src="docs/images/icon.png" alt="ScreenCraft" width="112" />
+
   <h1>ScreenCraft</h1>
   <p><strong>Modern ekran kaydedici, video/ses editörü, çok katmanlı timeline, PDF anlatım ve yapay zekâ stüdyosu.</strong></p>
   <p>
@@ -18,8 +19,25 @@
 > **Kısa ad:** Kaydet → kurgula → renklendir → sesi temizle → altyazı ekle → dışa aktar. Hepsi aynı uygulamada.
 
 <p align="center">
-  <img src="docs/images/screenshot.png" alt="ScreenCraft kayıt ekranı" width="860" />
+  <img width="1919" height="1079" alt="app" src="https://github.com/user-attachments/assets/0ba40c35-ac46-415e-82bc-e889b504334b" />
 </p>
+
+<img width="1919" height="1079" alt="Screenshot_7" src="https://github.com/user-attachments/assets/0fa4bcd1-008b-46e2-8922-6522f161c662" />
+
+<img width="1919" height="1079" alt="Screenshot_6" src="https://github.com/user-attachments/assets/5ff05240-b75a-44b5-bf06-e9d8f96bc8b0" />
+
+<img width="1919" height="1079" alt="Screenshot_5" src="https://github.com/user-attachments/assets/af2920b6-5c81-4304-bf22-5ba737d934ef" />
+
+<img width="1919" height="1079" alt="Screenshot_4" src="https://github.com/user-attachments/assets/db463dd5-8956-4fbb-8daa-2b050701feb3" />
+
+<img width="1919" height="1079" alt="Screenshot_3" src="https://github.com/user-attachments/assets/342b532d-4611-4bca-8e18-89db3410bb2c" />
+
+<img width="1919" height="1079" alt="Screenshot_2" src="https://github.com/user-attachments/assets/5e217220-afae-47c3-888b-b98b20828c88" />
+
+<img width="1919" height="1079" alt="Screenshot_1" src="https://github.com/user-attachments/assets/a4e48d64-61f1-4b91-bfe0-534961c23941" />
+
+<img width="1919" height="1079" alt="Screenshot_8" src="https://github.com/user-attachments/assets/6a8733b3-6a94-42d4-9f69-5c6a60b6774f" />
+
 
 ## İçindekiler
 
