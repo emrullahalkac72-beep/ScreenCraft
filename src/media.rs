@@ -978,7 +978,16 @@ mod tests {
             "640x360",
             "çıktı çözünürlüğü çift sayılara yuvarlanmalı"
         );
-        let dur = util::duration(&out.to_string_lossy());
+        // Windows'ta yeni yazılan dosya kısa süre kilitli kalabildiği için
+        // ffprobe birkaç kez denenir.
+        let mut dur = 0.0;
+        for _ in 0..20 {
+            dur = util::duration(&out.to_string_lossy());
+            if dur > 0.0 {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(100));
+        }
         assert!(dur > 1.0 && dur < 2.2, "beklenmeyen süre: {dur}");
         let _ = std::fs::remove_dir_all(&dir);
     }
