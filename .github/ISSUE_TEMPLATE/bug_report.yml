@@ -1,0 +1,92 @@
+name: Hata bildirimi
+description: Beklenmeyen bir davranış veya çökme bildirin.
+title: "[Hata]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bildirim için teşekkürler. Lütfen aynı sorunun daha önce bildirilmediğini kontrol edin.
+        Güvenlik açıklarını **burada paylaşmayın**; SECURITY.md dosyasındaki yolu izleyin.
+
+  - type: textarea
+    id: ozet
+    attributes:
+      label: Sorunun özeti
+      description: Ne oldu, ne olmasını bekliyordunuz?
+      placeholder: Kayıt başladıktan 5 saniye sonra video siyah kalıyor...
+    validations:
+      required: true
+
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Yeniden üretme adımları
+      description: Sorunu en küçük biçimde tekrar üretecek adımlar.
+      placeholder: |
+        1. Kayıt modülünde ...
+        2. FPS 30, CRF 18 seçin ...
+        3. F9 ile kaydı başlatın ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Beklenen ve gerçekleşen
+      description: Beklenen davranış ile gerçekleşen davranışı ayrı ayrı yazın.
+    validations:
+      required: true
+
+  - type: input
+    id: surum
+    attributes:
+      label: ScreenCraft sürümü
+      description: Yardım sayfasında veya EXE dosya özelliklerinde görünür.
+      placeholder: "1.0.34"
+    validations:
+      required: true
+
+  - type: input
+    id: sistem
+    attributes:
+      label: Windows sürümü ve ekran ölçeği
+      placeholder: "Windows 11 23H2, 125%, 1920x1080"
+    validations:
+      required: true
+
+  - type: input
+    id: ffmpeg
+    attributes:
+      label: FFmpeg sürümü
+      description: "`ffmpeg -version` çıktısının ilk satırı."
+      placeholder: "ffmpeg version 7.1 ..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: gunluk
+    attributes:
+      label: Hata mesajı / günlük
+      description: Ekranda görünen tam hata metni, FFmpeg günlüğü veya çökme bilgisi.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: ekler
+    attributes:
+      label: Ekran görüntüsü / dosya
+      description: Varsa ekran görüntüsünü sürükleyip bırakın. Özel bilgileri maskeleyin.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: kontroller
+    attributes:
+      label: Kontrol listesi
+      options:
+        - label: Aynı sorunun daha önce bildirilmediğini kontrol ettim.
+          required: true
+        - label: KULLANIM_KILAVUZU.md içindeki sorun giderme bölümünü okudum.
+          required: true

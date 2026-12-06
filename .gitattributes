@@ -1,0 +1,23 @@
+# Satır sonlarını otomatik yönet; ikili dosyaları dönüştürme.
+* text=auto
+
+*.rs       text
+*.toml     text
+*.md       text
+*.yml      text
+*.yaml     text
+*.json     text
+*.ps1      text
+*.py       text
+
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.webp     binary
+*.ico      binary
+*.ttf      binary
+*.exe      binary
+*.dll      binary
+*.zip      binary
+*.docx     binary
+*.pdf      binary

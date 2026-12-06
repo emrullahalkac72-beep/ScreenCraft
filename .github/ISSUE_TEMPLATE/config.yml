@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Kullanım kılavuzu
+    url: https://github.com/emrullahalkac72-beep/ScreenCraft/blob/main/KULLANIM_KILAVUZU.md
+    about: Kurulum, kayıt, timeline, PDF ve sorun giderme bölümleri.
+  - name: Güvenlik açığı bildir
+    url: https://github.com/emrullahalkac72-beep/ScreenCraft/security/advisories/new
+    about: Güvenlik açıklarını herkese açık issue olarak paylaşmayın; özel bildirim kullanın.

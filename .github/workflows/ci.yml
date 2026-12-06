@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Windows build ve test
+    runs-on: windows-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Rust stable kur
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cargo önbelleği
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "."
+
+      - name: Derle
+        run: cargo build --locked --all-targets
+
+      - name: Test et
+        run: cargo test --locked
+        env:
+          RUST_BACKTRACE: "1"

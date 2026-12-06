@@ -1,0 +1,45 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Derlenmiş çalıştırılabilir dosyalar ve yerel DLL'ler
+# (Dağıtım için GitHub Releases kullanılır.)
+/ScreenCraft.exe
+/pdfium.dll
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.ilk
+
+# Yerel dağıtım / paketleme çıktıları
+/dist/
+/release/
+/out/
+
+# Kullanıcı verileri ve medya projeleri
+*.aptproj
+*.log
+*.tmp
+*.part
+*.bak
+~$*
+
+# Editör ve IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# İşletim sistemi
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Ekran görüntüsü üretim ara dosyaları
+docs/images/*_preview.png
+docs/images/*_full.png

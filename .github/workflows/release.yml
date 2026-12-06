@@ -1,0 +1,61 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Windows sürüm paketi
+    runs-on: windows-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Rust stable kur
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cargo önbelleği
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "."
+
+      - name: Sürüm derlemesi
+        run: cargo build --release --locked
+
+      - name: PDFium DLL'ini doğrula
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "target/release/pdfium.dll")) {
+            Write-Host "pdfium.dll hedef klasörde yok; indiriliyor..."
+            ./tools/prepare-pdfium.ps1
+            Copy-Item pdfium.dll target/release/pdfium.dll -Force
+          }
+          if (-not (Test-Path "target/release/pdfium.dll")) {
+            throw "pdfium.dll bulunamadı. Release paketi oluşturulamaz."
+          }
+
+      - name: Paketi hazırla
+        shell: pwsh
+        run: |
+          $name = "ScreenCraft-${{ github.ref_name }}-win64"
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item target/release/ScreenCraft.exe dist/
+          Copy-Item target/release/pdfium.dll dist/
+          Copy-Item README.md,KULLANIM_KILAVUZU.md,CHANGELOG.md,LICENSE dist/
+          Compress-Archive -Path dist/* -DestinationPath "$name.zip" -Force
+          "ASSET=$name.zip" >> $env:GITHUB_ENV
+
+      - name: GitHub Release oluştur
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ASSET }}
+          generate_release_notes: true
+          draft: false
+          prerelease: false

@@ -1,0 +1,61 @@
+name: Özellik talebi
+description: Yeni bir özellik veya iyileştirme önerin.
+title: "[Özellik]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Öneriniz için teşekkürler. Lütfen önce benzer bir talebin olup olmadığını kontrol edin.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hangi sorunu çözüyor?
+      description: Mevcut iş akışınızda yaşadığınız eksiklik veya zorluk.
+      placeholder: Uzun kayıtlarda ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: cozum
+    attributes:
+      label: Önerilen çözüm
+      description: Nasıl bir davranış veya arayüz bekliyorsunuz?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatifler
+    attributes:
+      label: Düşündüğünüz alternatifler
+      description: Başka çözümler veya geçici iş akışları.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: kapsam
+    attributes:
+      label: İlgili modül
+      options:
+        - Kayıt / canlı yayın
+        - Düzenleme
+        - Timeline
+        - Renk
+        - Ses editörü
+        - Altyazı / metin
+        - PDF Anlatım
+        - Yapay Zekâ
+        - Video İndir
+        - Ayarlar / arayüz
+        - Diğer
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: kontroller
+    attributes:
+      label: Kontrol listesi
+      options:
+        - label: Benzer bir özellik talebi olmadığını kontrol ettim.
+          required: true
