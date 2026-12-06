@@ -88,7 +88,7 @@ New-Item -ItemType Directory -Force dist | Out-Null
 Copy-Item target\release\ScreenCraft.exe dist\
 Copy-Item target\release\pdfium.dll dist\
 Copy-Item README.md,KULLANIM_KILAVUZU.md dist\
-Compress-Archive -Path dist\* -DestinationPath ScreenCraft-1.0.34-win64.zip -Force
+Compress-Archive -Path dist\* -DestinationPath ScreenCraft-v1.0.34-win64.zip -Force
 ```
 
 ## Sık karşılaşılan derleme sorunları

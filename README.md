@@ -62,7 +62,7 @@
 
 ## Hızlı başlangıç
 
-1. [Releases](https://github.com/emrullahalkac72-beep/ScreenCraft/releases) sayfasından en güncel `ScreenCraft-1.0.34-win64.zip` dosyasını indirin.
+1. [Releases](https://github.com/emrullahalkac72-beep/ScreenCraft/releases) sayfasından en güncel `ScreenCraft-v1.0.34-win64.zip` dosyasını indirin.
 2. ZIP'i bir klasöre çıkarın. `ScreenCraft.exe` ve `pdfium.dll` aynı klasörde kalmalıdır.
 3. FFmpeg'in kurulu ve `PATH` içinde olduğunu doğrulayın:
 
