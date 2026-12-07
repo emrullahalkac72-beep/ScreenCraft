@@ -1,5 +1,6 @@
 <div align="center">
   <img src="docs/images/icon.png" alt="ScreenCraft" width="112" />
+[ScreenCraft-Kullanim-Kilavuzu.pdf](https://github.com/user-attachments/files/35965397/ScreenCraft-Kullanim-Kilavuzu.pdf)
 
   <h1 style="font-weight: 800; color: #333333; font-family: sans-serif;"><span style="color: #FF8C00;">Screen</span>Craft</h1>
   <p><strong>Modern ekran kaydedici, video/ses editörü, çok katmanlı timeline, PDF anlatım ve yapay zekâ stüdyosu.</strong></p>
